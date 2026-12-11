@@ -25,8 +25,10 @@ sudo bash install.sh
 ## Important Notes
 
 - **Take a system snapshot before installation.**
+- **Do not log out of your PC during installation.** Wait until the installation process is completely finished.
 - Configure Google Authenticator manually after installation.
 - The `install.sh` script does not configure Google Authenticator automatically.
+- If you are installing the project inside a virtual machine, make sure camera access is enabled and the webcam is properly connected to the VM.
 - This project is designed for Kali Linux.
 
 ## Technologies Used
