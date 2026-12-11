@@ -7,7 +7,7 @@ A Linux-based security monitoring and authentication system using PAM, Google Au
 ### Step 1: Clone the Repository
 
 ```bash
-git clone YOUR_GITHUB_REPOSITORY_LINK
+git clone https://github.com/CRAZY-HACKER-LAB/Cyber-Guard.git
 ```
 
 ### Step 2: Navigate to the Project Directory
