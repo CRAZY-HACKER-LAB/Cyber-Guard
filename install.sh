@@ -70,13 +70,19 @@ info "Updating package lists and installing dependencies..."
 export DEBIAN_FRONTEND=noninteractive
 apt-get update
 apt-get install -y \
-    build-essential cmake git \
-    qt6-base-dev \
-    libopencv-dev \
-    libpam-google-authenticator \
-    google-authenticator \
-    lightdm \
-    libpam-modules
+build-essential \
+cmake \
+git \
+pkg-config \
+python3 \
+pamtester \
+v4l-utils \
+ffmpeg \
+qt6-base-dev \
+libopencv-dev \
+libpam-google-authenticator \
+lightdm \
+libpam-modules
 
 command -v google-authenticator >/dev/null 2>&1 || die "google-authenticator command was not installed."
 ldconfig
