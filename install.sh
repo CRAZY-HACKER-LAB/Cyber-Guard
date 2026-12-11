@@ -192,17 +192,35 @@ text = path.read_text()
 start_marker = "# CYBERGUARD AUTHENTICATION BLOCK"
 end_marker = "# END CYBERGUARD AUTHENTICATION BLOCK"
 
-block = """# CYBERGUARD AUTHENTICATION BLOCK
-# Three failed passwords activate Google Authenticator.
+block = """
+# CYBERGUARD AUTHENTICATION BLOCK
+
+# Check Linux password
 auth [success=2 default=ignore] pam_unix.so
+
+# Count incorrect password attempts
 auth required pam_exec.so quiet /usr/local/sbin/cyberguard-password-failure
+
+# Reject incorrect password
 auth requisite pam_deny.so
 
+# Check whether OTP is required
 auth [success=2 default=ignore] pam_exec.so quiet /usr/local/sbin/cyberguard-otp-required
+
+# Verify Google Authenticator OTP
 auth [success=1 default=bad] pam_google_authenticator.so [authtok_prompt=Verification code: ]
-auth required pam_exec.so quiet /usr/local/sbin/cyberguard-otp-failure
+
+# Count incorrect OTP attempts
+auth [success=1 default=die] pam_exec.so quiet /usr/local/sbin/cyberguard-otp-failure
+
+# Reset counters after successful authentication
+auth required pam_exec.so quiet /usr/local/sbin/cyberguard-otp-reset
+
+# Final authentication permission
 auth required pam_permit.so
+
 # END CYBERGUARD AUTHENTICATION BLOCK
+
 """
 
 if start_marker in text:
