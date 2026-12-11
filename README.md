@@ -13,7 +13,7 @@ git clone https://github.com/CRAZY-HACKER-LAB/Cyber-Guard.git
 ### Step 2: Navigate to the Project Directory
 
 ```bash
-cd CyberGuard
+cd Cyber-Guard
 ```
 
 ### Step 3: Run the Installation Script
