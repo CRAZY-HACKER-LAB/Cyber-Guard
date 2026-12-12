@@ -8,7 +8,7 @@ Cyber Guard is a Linux-based security monitoring and authentication system desig
 - **Two-Factor Authentication:** Activates Google Authenticator OTP after three failed password attempts.
 - **OTP Verification:** Provides additional authentication to prevent unauthorized access.
 - **Security Alerts:** Notifies users about login activity.
-- 
+
 # Cyber-Guard Setup Guide
 
 ## Step 1: Install Google Authenticator on Kali
