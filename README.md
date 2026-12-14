@@ -1,6 +1,8 @@
 # Cyber Guard
 
 Cyber Guard is a Linux-based security monitoring and authentication system designed to prevent unauthorized access. It uses PAM (Pluggable Authentication Modules) to monitor login attempts and detect suspicious activity. When an incorrect password is entered, the system captures a photo of the person attempting to log in and records the failed attempt. After three consecutive failed password attempts, Google Authenticator OTP verification is triggered, adding an extra layer of security. It also monitors successful logins and alerts users about login activity.
+<img width="1015" height="786" alt="image" src="https://github.com/user-attachments/assets/44925dd6-6e6b-429e-9595-aedaaf77051d" />
+
 
 **Key Features:**
 - **Photo Capture:** Captures an image after an incorrect password attempt.
